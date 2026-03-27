@@ -72,13 +72,6 @@
 ---
 
 ## 🚀 Setup & Run
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/chatbuddy.git
-cd chatbuddy
-```
-
 ### 2. Open in browser
 ```bash
 open index.html        # macOS
@@ -101,8 +94,6 @@ chatbuddy/
 ```
 
 ---
-
-## 🔧 How to Add a Real Socket.io Backend
 
 This project is a UI demo. To make it truly real-time:
 
@@ -164,14 +155,6 @@ socket.on('typing', (name) => { indicator.textContent = `${name} is typing...`; 
 
 ---
 
-## 🌐 Deploy to GitHub Pages
-
-1. Push to GitHub
-2. Repo → **Settings** → **Pages** → Source: **main / root**
-3. Live at: `https://YOUR_USERNAME.github.io/chatbuddy`
-
----
-
 ## 📄 License
 
 [MIT](LICENSE) © 2025 Lokesh Kumar
@@ -181,4 +164,4 @@ socket.on('typing', (name) => { indicator.textContent = `${name} is typing...`; 
 ## 👨‍💻 Author
 
 **Lokesh Kumar** · Sonipat, Haryana, India
-📧 17mr.antil@gmail.com · 🐙 [GitHub](https://github.com/YOUR_USERNAME)
+📧 17mr.antil@gmail.com · 🐙 [GitHub](https://github.com/LokeshAntil28)
